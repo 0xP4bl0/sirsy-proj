@@ -46,7 +46,7 @@ The default values work for a standard XAMPP installation (no password on `root`
 
 ### 5. Open the app
 
-Go to <http://localhost/DRAMS/ceit-drams/> in your browser. You should see the login screen.
+Go to <https://github.com/0xP4bl0/sirsy-proj/> in your browser. You should see the login screen.
 
 ### 6. Create your first account
 
