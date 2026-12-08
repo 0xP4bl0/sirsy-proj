@@ -75,6 +75,10 @@ ceit-drams/
 │   │   └── documents.php       # Available document types
 │   ├── models/                 # App\Models\ autoloads from here
 │   ├── views/
+│   │   ├── api/
+│   │   │   ├── index.php       # JSON API front controller
+│   │   │   ├── AuthController.php
+│   │   │   └── RequestController.php
 │   │   ├── auth/login.php      # CvSU-branded email/password login UI
 │   │   ├── auth/register.php   # Registration UI
 │   │   ├── admin/index.php     # /admin staff queue
@@ -134,6 +138,7 @@ ceit-drams/
 | `/documents`       | Document catalog: cards, filters, preview                                             |
 | `/attachment`      | Streams `?request=<id>`; `&inline=1` serves the file inline instead of downloading it |
 | `/logout`          | Redirects to `/login`                                                                 |
+| `/api/*`           | JSON API (login, register, logout, requests, request details)                         |
 
 ## How it works
 
